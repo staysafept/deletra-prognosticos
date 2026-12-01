@@ -6779,7 +6779,8 @@
           "fora": "FC Porto",
           "idCasa": 5530,
           "idFora": 503,
-          "resultado": ""
+          "resultado": "",
+          "jogoDaSemana": true
         },
         {
           "casa": "SC Braga",
@@ -6824,8 +6825,204 @@
           "resultado": ""
         }
       ],
-      "patronos": [],
-      "post": ""
+      "patronos": [
+        {
+          "ref": "1yn8966",
+          "nome": "Bruno Almeida",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "1",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "ref": "1lqfl00",
+          "nome": "Manuel Azevedo",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "X",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "o7pj2f",
+          "nome": "Leandro Silva",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "1",
+            "2",
+            "X",
+            "2"
+          ]
+        },
+        {
+          "ref": "17df6w",
+          "nome": "Gonçalo Santos04",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "X",
+            "X",
+            "X",
+            "2",
+            "2",
+            "X"
+          ]
+        },
+        {
+          "ref": "b6hvf0",
+          "nome": "luis fonseca",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "1",
+            "1",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "ref": "irr4cm",
+          "nome": "Miguel Tavares",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "ref": "a94ncr",
+          "nome": "Hugo Filipe",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "1",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "s8gx1u",
+          "nome": "Joaoserem",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "ref": "18sm94e",
+          "nome": "Pedro Mendes",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "1",
+            "1",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1gumk2u",
+          "nome": "Ricardo Ferreira",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "x5uxcr",
+          "nome": "Rui Gonçalves",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "1",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1ymxu64",
+          "nome": "bernardo osorio",
+          "picks": [
+            "1",
+            "X",
+            "2",
+            "1",
+            "X",
+            "1",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "f9uu7v",
+          "nome": "Gabriel Marques",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "X",
+            "X",
+            "1",
+            "X",
+            "X",
+            "2"
+          ]
+        }
+      ],
+      "post": "https://www.patreon.com/DeLetra/posts/previsoes-dos-13-176820863"
     }
   ]
 }
