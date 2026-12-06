@@ -6765,21 +6765,21 @@
           "fora": "Marítimo",
           "idCasa": 498,
           "idFora": 5575,
-          "resultado": ""
+          "resultado": "3-2"
         },
         {
           "casa": "Nacional",
           "fora": "SL Benfica",
           "idCasa": 5529,
           "idFora": 1903,
-          "resultado": ""
+          "resultado": "0-4"
         },
         {
           "casa": "Santa Clara",
           "fora": "FC Porto",
           "idCasa": 5530,
           "idFora": 503,
-          "resultado": "",
+          "resultado": "2-2",
           "jogoDaSemana": true
         },
         {
@@ -6787,7 +6787,7 @@
           "fora": "FC Arouca",
           "idCasa": 5613,
           "idFora": 712,
-          "resultado": ""
+          "resultado": "3-2"
         },
         {
           "casa": "Est. Amadora",
@@ -7019,6 +7019,396 @@
             "X",
             "X",
             "2"
+          ]
+        },
+        {
+          "ref": "1t7b4qt",
+          "nome": "usiL",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "2",
+            "X",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "5lwn4n",
+          "nome": "Palma1904",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "1",
+            "1",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "7oqpsv",
+          "nome": "João Moreira Martins",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1cggrw9",
+          "nome": "João Ameixa",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "2",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1d9piu0",
+          "nome": "JOSE PIRES",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "y8kp0x",
+          "nome": "carlos silva",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "78qcek",
+          "nome": "Rodrigo Zeferino",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1npqsof",
+          "nome": "Ricardo Costa",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "1",
+            "X",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "il29lq",
+          "nome": "Jose Batista",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "gvv1ch",
+          "nome": "ENTRE/LINHAS",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "X",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "8jkp8d",
+          "nome": "André Silva",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "X",
+            "X",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "jf6eel",
+          "nome": "Leonardo Conceição",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "1",
+            "2",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "ref": "1oun4ta",
+          "nome": "Rodrigo Táboas",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "rbxyxc",
+          "nome": "Hugo Ganhão",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "X",
+            "X",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "ref": "156um9z",
+          "nome": "Visão do Adepto",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "2"
+          ]
+        },
+        {
+          "ref": "2rv40x",
+          "nome": "Silva Hugo",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "1",
+            "X",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "ref": "efq6zr",
+          "nome": "Simao filipe Oliveira silva",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "2",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "11hzlsm",
+          "nome": "Ricardo Cruz",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "1",
+            "2",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "ref": "dpxm54",
+          "nome": "Diogo Piedade",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "ref": "bmpnn4",
+          "nome": "Bruno Ferreira",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1omxnj",
+          "nome": "Diogo Sousa",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1i0mfnc",
+          "nome": "Miguel Lourenço",
+          "picks": [
+            "",
+            "2",
+            "X",
+            "1",
+            "2",
+            "X",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "7qt8am",
+          "nome": "Axel Afonso",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "X",
+            "2",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "ref": "vvgcpw",
+          "nome": "Bruno Rodrigues",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "2",
+            "1",
+            "2",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "ref": "us8r7s",
+          "nome": "Flávio Carvalho",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "mp4qva",
+          "nome": "Afonso Maria",
+          "picks": [
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "X",
+            "1",
+            "X",
+            "1"
           ]
         }
       ],
