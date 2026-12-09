@@ -22,6 +22,11 @@
     "premioDoMes": [],
     "vencedores": [
       {
+        "mes": "2026-11",
+        "nome": "Carlos Silva",
+        "premio": ""
+      },
+      {
         "mes": "2026-10",
         "nome": "Pedro Mendes",
         "premio": ""
