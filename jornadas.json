@@ -7413,6 +7413,79 @@
         }
       ],
       "post": "https://www.patreon.com/DeLetra/posts/previsoes-dos-13-176820863"
+    },
+    {
+      "n": 14,
+      "mes": "2026-12",
+      "nomeDoMes": "Dezembro de 2026",
+      "ate": "2026-12-14T20:15:00.000Z",
+      "jogos": [
+        {
+          "casa": "Académico",
+          "fora": "FC Arouca",
+          "idCasa": 5527,
+          "idFora": 712,
+          "resultado": ""
+        },
+        {
+          "casa": "Estoril Praia",
+          "fora": "Santa Clara",
+          "idCasa": 582,
+          "idFora": 5530,
+          "resultado": ""
+        },
+        {
+          "casa": "Marítimo",
+          "fora": "Rio Ave FC",
+          "idCasa": 5575,
+          "idFora": 496,
+          "resultado": ""
+        },
+        {
+          "casa": "Gil Vicente FC",
+          "fora": "Sporting CP",
+          "idCasa": 5533,
+          "idFora": 498,
+          "resultado": ""
+        },
+        {
+          "casa": "Casa Pia AC",
+          "fora": "Nacional",
+          "idCasa": 6618,
+          "idFora": 5529,
+          "resultado": ""
+        },
+        {
+          "casa": "Moreirense",
+          "fora": "FC Famalicão",
+          "idCasa": 583,
+          "idFora": 5531,
+          "resultado": ""
+        },
+        {
+          "casa": "Vitória SC",
+          "fora": "FC Alverca",
+          "idCasa": 5543,
+          "idFora": 7822,
+          "resultado": ""
+        },
+        {
+          "casa": "FC Porto",
+          "fora": "Est. Amadora",
+          "idCasa": 503,
+          "idFora": 9136,
+          "resultado": ""
+        },
+        {
+          "casa": "SL Benfica",
+          "fora": "SC Braga",
+          "idCasa": 1903,
+          "idFora": 5613,
+          "resultado": ""
+        }
+      ],
+      "patronos": [],
+      "post": ""
     }
   ]
 }
