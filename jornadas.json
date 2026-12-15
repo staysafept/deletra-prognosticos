@@ -8043,7 +8043,8 @@
           "fora": "Vitória SC",
           "idCasa": 5530,
           "idFora": 5543,
-          "resultado": ""
+          "resultado": "",
+          "jogoDaSemana": true
         },
         {
           "casa": "Rio Ave FC",
