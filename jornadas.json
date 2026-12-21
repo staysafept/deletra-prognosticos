@@ -8015,35 +8015,35 @@
           "fora": "Gil Vicente FC",
           "idCasa": 7822,
           "idFora": 5533,
-          "resultado": ""
+          "resultado": "0-1"
         },
         {
           "casa": "FC Arouca",
           "fora": "Casa Pia AC",
           "idCasa": 712,
           "idFora": 6618,
-          "resultado": ""
+          "resultado": "1-1"
         },
         {
           "casa": "Nacional",
           "fora": "Moreirense",
           "idCasa": 5529,
           "idFora": 583,
-          "resultado": ""
+          "resultado": "1-1"
         },
         {
           "casa": "Est. Amadora",
           "fora": "Marítimo",
           "idCasa": 9136,
           "idFora": 5575,
-          "resultado": ""
+          "resultado": "1-1"
         },
         {
           "casa": "Santa Clara",
           "fora": "Vitória SC",
           "idCasa": 5530,
           "idFora": 5543,
-          "resultado": "",
+          "resultado": "1-1",
           "jogoDaSemana": true
         },
         {
@@ -8051,14 +8051,14 @@
           "fora": "SL Benfica",
           "idCasa": 496,
           "idFora": 1903,
-          "resultado": ""
+          "resultado": "2-5"
         },
         {
           "casa": "FC Famalicão",
           "fora": "FC Porto",
           "idCasa": 5531,
           "idFora": 503,
-          "resultado": ""
+          "resultado": "3-4"
         },
         {
           "casa": "SC Braga",
