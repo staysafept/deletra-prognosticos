@@ -8635,7 +8635,8 @@
           "fora": "Sporting CP",
           "idCasa": 1903,
           "idFora": 498,
-          "resultado": ""
+          "resultado": "",
+          "jogoDaSemana": true
         },
         {
           "casa": "Estoril Praia",
