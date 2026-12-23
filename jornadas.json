@@ -8065,14 +8065,14 @@
           "fora": "Académico",
           "idCasa": 5613,
           "idFora": 5527,
-          "resultado": ""
+          "resultado": "3-2"
         },
         {
           "casa": "Sporting CP",
           "fora": "Estoril Praia",
           "idCasa": 498,
           "idFora": 582,
-          "resultado": ""
+          "resultado": "3-1"
         }
       ],
       "patronos": [
@@ -8588,6 +8588,79 @@
         }
       ],
       "post": "https://www.patreon.com/DeLetra/posts/previsoes-dos-15-178349221?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
+    },
+    {
+      "n": 16,
+      "mes": "2026-12",
+      "nomeDoMes": "Dezembro de 2026",
+      "ate": "2027-01-03T20:30:00.000Z",
+      "jogos": [
+        {
+          "casa": "Santa Clara",
+          "fora": "Est. Amadora",
+          "idCasa": 5530,
+          "idFora": 9136,
+          "resultado": ""
+        },
+        {
+          "casa": "Marítimo",
+          "fora": "SC Braga",
+          "idCasa": 5575,
+          "idFora": 5613,
+          "resultado": ""
+        },
+        {
+          "casa": "Gil Vicente FC",
+          "fora": "FC Arouca",
+          "idCasa": 5533,
+          "idFora": 712,
+          "resultado": ""
+        },
+        {
+          "casa": "FC Porto",
+          "fora": "Nacional",
+          "idCasa": 503,
+          "idFora": 5529,
+          "resultado": ""
+        },
+        {
+          "casa": "Casa Pia AC",
+          "fora": "FC Famalicão",
+          "idCasa": 6618,
+          "idFora": 5531,
+          "resultado": ""
+        },
+        {
+          "casa": "SL Benfica",
+          "fora": "Sporting CP",
+          "idCasa": 1903,
+          "idFora": 498,
+          "resultado": ""
+        },
+        {
+          "casa": "Estoril Praia",
+          "fora": "FC Alverca",
+          "idCasa": 582,
+          "idFora": 7822,
+          "resultado": ""
+        },
+        {
+          "casa": "Moreirense",
+          "fora": "Académico",
+          "idCasa": 583,
+          "idFora": 5527,
+          "resultado": ""
+        },
+        {
+          "casa": "Vitória SC",
+          "fora": "Rio Ave FC",
+          "idCasa": 5543,
+          "idFora": 496,
+          "resultado": ""
+        }
+      ],
+      "patronos": [],
+      "post": ""
     }
   ]
 }
