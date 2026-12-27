@@ -8660,7 +8660,428 @@
           "resultado": ""
         }
       ],
-      "patronos": [],
+      "patronos": [
+        {
+          "ref": "2rv40x",
+          "nome": "Silva Hugo",
+          "picks": [
+            "1",
+            "X",
+            "1",
+            "1",
+            "X",
+            "X",
+            "1",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "irr4cm",
+          "nome": "Miguel Tavares",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "3vema6",
+          "nome": "Gonçalo Pia",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1yn8966",
+          "nome": "Bruno Almeida",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "1t7b4qt",
+          "nome": "usiL",
+          "picks": [
+            "1",
+            "X",
+            "X",
+            "1",
+            "2",
+            "2",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1di6kt7",
+          "nome": "Luís Correia",
+          "picks": [
+            "1",
+            "X",
+            "2",
+            "1",
+            "2",
+            "1",
+            "1",
+            "X",
+            "X"
+          ]
+        },
+        {
+          "ref": "5lwn4n",
+          "nome": "Palma1904",
+          "picks": [
+            "1",
+            "1",
+            "X",
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "ref": "x5uxcr",
+          "nome": "Rui Gonçalves",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "X",
+            "2",
+            "1",
+            "1",
+            "X"
+          ]
+        },
+        {
+          "ref": "1lqfl00",
+          "nome": "Manuel Azevedo",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "o7pj2f",
+          "nome": "Leandro Silva",
+          "picks": [
+            "1",
+            "X",
+            "1",
+            "1",
+            "2",
+            "2",
+            "1",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1cggrw9",
+          "nome": "João Ameixa",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "dpxm54",
+          "nome": "Diogo Piedade",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "a94ncr",
+          "nome": "Hugo Filipe",
+          "picks": [
+            "X",
+            "2",
+            "1",
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            ""
+          ]
+        },
+        {
+          "ref": "18sm94e",
+          "nome": "Pedro Mendes",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "ref": "1ymxu64",
+          "nome": "Bernardo Osório",
+          "picks": [
+            "1",
+            "X",
+            "1",
+            "1",
+            "2",
+            "X",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "il29lq",
+          "nome": "Jose Batista",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "2",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "vvgcpw",
+          "nome": "Bruno Rodrigues",
+          "picks": [
+            "1",
+            "X",
+            "1",
+            "1",
+            "2",
+            "X",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1oun4ta",
+          "nome": "Rodrigo Táboas",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "X",
+            "1",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1d9piu0",
+          "nome": "José Pires",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "X",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "156um9z",
+          "nome": "Visão do Adepto",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "2",
+            "2",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "bmpnn4",
+          "nome": "Bruno Ferreira",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "X",
+            "1",
+            "X",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "7qt8am",
+          "nome": "Axel Afonso",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "X",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "11hzlsm",
+          "nome": "Ricardo Cruz",
+          "picks": [
+            "1",
+            "2",
+            "1",
+            "1",
+            "2",
+            "1",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "8jkp8d",
+          "nome": "André Silva",
+          "picks": [
+            "X",
+            "2",
+            "X",
+            "1",
+            "1",
+            "X",
+            "1",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "y8kp0x",
+          "nome": "Carlos Silva",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "ref": "gvv1ch",
+          "nome": "ENTRE/LINHAS",
+          "picks": [
+            "1",
+            "X",
+            "X",
+            "1",
+            "2",
+            "1",
+            "X",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "1omxnj",
+          "nome": "Diogo Sousa",
+          "picks": [
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1",
+            "2",
+            "X",
+            "1"
+          ]
+        },
+        {
+          "ref": "mp4qva",
+          "nome": "Afonso Maria",
+          "picks": [
+            "1",
+            "X",
+            "1",
+            "1",
+            "2",
+            "X",
+            "1",
+            "X",
+            "1"
+          ]
+        }
+      ],
       "post": "https://www.patreon.com/DeLetra/posts/previsoes-dos-16-179156936"
     }
   ]
